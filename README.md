@@ -1,4 +1,4 @@
-# Olá, eu sou Lucas Matheus 
+# Olá, eu sou Lucas Matheus
 
 ## Analytics Engineer | Data Engineering | Analytics & BI | Applied Data Science
 
@@ -17,6 +17,9 @@ Meu posicionamento principal é como **Analytics Engineer** — profissional que
 ### [Power BI Usage Monitor](https://github.com/Merchynn/power-bi-usage-monitor)
 Pipeline de governança que coleta inventário e acessos do Power BI, mantém histórico em SQLite/PostgreSQL e entrega uma camada analítica para acompanhar adoção e utilização do ambiente.
 
+### [Employee Location Data Pipeline](https://github.com/Merchynn/employee-location-data-pipeline)
+Pipeline Excel/SharePoint para dados de deslocamento, com validações, distância geodésica, staging, carga transacional no PostgreSQL e contrato analítico para Power BI.
+
 ### [BigQuery Export Consolidator](https://github.com/Merchynn/data_bureau_bk)
 Consolidação por streaming de exports fragmentados e compactados do BigQuery, com consumo constante de memória, escrita atômica, CLI e testes automatizados.
 
@@ -28,9 +31,6 @@ Processamento de arquivos BZ2 em chunks, upload para Google Cloud Storage e carg
 
 ### [Nested JSON Transformation](https://github.com/Merchynn/tratamento_json_B2E)
 Normalização de estruturas JSON aninhadas e transformação em uma base tabular pronta para análise.
-
-### [Contingency Data Treatment](https://github.com/Merchynn/tratamento_pco)
-Tratamento de endereços, validação, carga transacional no SQL Server e proteção por rollback.
 
 ## Tecnologias
 
@@ -55,4 +55,3 @@ Busco construir soluções que não apenas funcionem, mas que também sejam rast
 
 - [LinkedIn](https://www.linkedin.com/in/lucas-matheus-de-lima-barreto-754411214/)
 - **E-mail:** matheus9lucas@gmail.com
-- Telefone: 11943545856
