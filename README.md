@@ -10,12 +10,15 @@ Meu posicionamento principal é como **Analytics Engineer** — profissional que
 
 - **Engenharia de Dados:** pipelines ETL/ELT, integrações com APIs, processamento de arquivos, bancos relacionais, BigQuery e automação de jobs.
 - **Analytics Engineering e BI:** modelagem analítica, SQL, Power BI, DAX, Power Query, governança, métricas e monitoramento de ambientes de BI.
-- **Ciência de Dados Aplicada:** análise exploratória, preparação de dados, estatística e desenvolvimento progressivo de soluções preditivas orientadas a problemas reais.
+- **Ciência de Dados Aplicada:** análise exploratória, modelagem preditiva, validação temporal, calibração, estabilidade, explicabilidade e tradução de modelos em decisões de negócio.
 
 ## Projetos em destaque
 
 ### [Power BI Usage Monitor](https://github.com/Merchynn/power-bi-usage-monitor)
 Pipeline de governança que coleta inventário e acessos do Power BI, mantém histórico em SQLite/PostgreSQL e entrega uma camada analítica para acompanhar adoção e utilização do ambiente.
+
+### [Credit Model Validity](https://github.com/Merchynn/CREDIT_MODEL_VALITY)
+Validação de modelo de crédito com dados sintéticos, split temporal, comparação entre modelos, calibração, PSI, fairness, faixas de risco e simulação de política.
 
 ### [Employee Location Data Pipeline](https://github.com/Merchynn/employee-location-data-pipeline)
 Pipeline Excel/SharePoint para dados de deslocamento, com validações, distância geodésica, staging, carga transacional no PostgreSQL e contrato analítico para Power BI.
@@ -29,14 +32,12 @@ Pipeline para download, classificação, transformação e consolidação dos da
 ### [BZ2 to BigQuery Pipeline](https://github.com/Merchynn/subida_bucket_bigquery)
 Processamento de arquivos BZ2 em chunks, upload para Google Cloud Storage e carga histórica no BigQuery.
 
-### [Nested JSON Transformation](https://github.com/Merchynn/tratamento_json_B2E)
-Normalização de estruturas JSON aninhadas e transformação em uma base tabular pronta para análise.
-
 ## Tecnologias
 
-**Linguagens e análise:** Python, SQL, pandas, NumPy  
+**Linguagens e análise:** Python, SQL, pandas, NumPy, scikit-learn  
 **Bancos e cloud:** PostgreSQL, SQL Server, SQLite, BigQuery, Google Cloud Storage  
 **Analytics e BI:** Power BI, DAX, Power Query, modelagem dimensional  
+**Ciência de Dados:** classificação, validação out-of-time, AUC, KS, calibração, PSI e fairness  
 **Integrações e automação:** REST APIs, Microsoft Graph, Power BI Admin API, Selenium, Windows Task Scheduler  
 **Engenharia:** Git, testes automatizados, configuração por ambiente, logging e documentação técnica
 
