@@ -10,12 +10,12 @@ Meu posicionamento principal é como **Analytics Engineer** — profissional que
 
 - **Engenharia de Dados:** pipelines ETL/ELT, integrações com APIs, processamento de arquivos, bancos relacionais, BigQuery e automação de jobs.
 - **Analytics Engineering e BI:** modelagem analítica, SQL, Power BI, DAX, Power Query, governança, métricas e monitoramento de ambientes de BI.
-- **Ciência de Dados Aplicada:** análise exploratória, preparação de dados, estatística e construção de soluções preditivas orientadas a problemas reais.
+- **Ciência de Dados Aplicada:** análise exploratória, preparação de dados, estatística e desenvolvimento progressivo de soluções preditivas orientadas a problemas reais.
 
 ## Projetos em destaque
 
 ### [Power BI Usage Monitor](https://github.com/Merchynn/power-bi-usage-monitor)
-Pipeline de governança que coleta inventário, acessos e atualizações do Power BI, mantém histórico em SQLite/PostgreSQL e entrega visões analíticas para um dashboard de adoção e saúde do ambiente.
+Pipeline de governança que coleta inventário e acessos do Power BI, mantém histórico em SQLite/PostgreSQL e entrega uma camada analítica para acompanhar adoção e utilização do ambiente.
 
 ### [BigQuery Export Consolidator](https://github.com/Merchynn/data_bureau_bk)
 Consolidação por streaming de exports fragmentados e compactados do BigQuery, com consumo constante de memória, escrita atômica, CLI e testes automatizados.
