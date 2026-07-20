@@ -1,4 +1,4 @@
-# Olá, eu sou Lucas Matheus 👋
+# Olá, eu sou Lucas Matheus 
 
 ## Analytics Engineer | Data Engineering | Analytics & BI | Applied Data Science
 
@@ -55,3 +55,4 @@ Busco construir soluções que não apenas funcionem, mas que também sejam rast
 
 - [LinkedIn](https://www.linkedin.com/in/lucas-matheus-de-lima-barreto-754411214/)
 - **E-mail:** matheus9lucas@gmail.com
+- Telefone: 11943545856
